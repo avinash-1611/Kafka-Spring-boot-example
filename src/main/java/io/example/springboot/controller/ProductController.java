@@ -10,18 +10,18 @@ import org.springframework.web.bind.annotation.RestController;
 
 import java.util.List;
 
-//is used in Spring boot
-//is used t create Restful Web Services (REST API)
-//it tell to spring that class handles HTTP requests and responses
+// is used in Spring boot
+// is used t create Restful Web Services (REST API)
+// it tell to spring that class handles HTTP requests and responses
 // internally it combine @Controller and @ResponseBody
-//@Controller - this annotation is used to define a controller class in Spring MVC.
+// @Controller - this annotation is used to define a controller class in Spring MVC.
 // It indicates that the class is responsible for handling HTTP requests and returning responses.
 // The @Controller annotation is typically used in traditional web applications where the controller returns views (HTML pages) to the client.
-//@ResponseBody - returns the response directly as the body of the HTTP response, rather than rendering a view.
+// @ResponseBody - returns the response directly as the body of the HTTP response, rather than rendering a view.
 @RestController
 @RequestMapping("/API")
 // used to map on http request URL to controller or specific controller method
-//this is class level. it defines a base URL for all method in the controller
+// this is class level. it defines a base URL for all method in the controller
 public class ProductController {
 
     @Autowired
