@@ -1,7 +1,7 @@
-package io.example.springboot.controller;
+package io.example.jparepositoryexample.controller;
 
-import io.example.springboot.dto.Product;
-import io.example.springboot.service.ProductService;
+import io.example.jparepositoryexample.dto.Product;
+import io.example.jparepositoryexample.service.ProductService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
